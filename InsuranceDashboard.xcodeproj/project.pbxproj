@@ -1,0 +1,294 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+	2B9F9A772C9CB16F0040A1A0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2B9F9A722C9CB16F0040A1A0 /* Assets.xcassets */; };
+	2B9F9A782C9CB16F0040A1A0 /* InsuranceDashboardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B9F9A742C9CB16F0040A1A0 /* InsuranceDashboardApp.swift */; };
+	2B9F9A792C9CB16F0040A1A0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B9F9A752C9CB16F0040A1A0 /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+	2B9F9A6F2C9CB16F0040A1A0 /* InsuranceDashboard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InsuranceDashboard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+	2B9F9A722C9CB16F0040A1A0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+	2B9F9A732C9CB16F0040A1A0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+	2B9F9A742C9CB16F0040A1A0 /* InsuranceDashboardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsuranceDashboardApp.swift; sourceTree = "<group>"; };
+	2B9F9A752C9CB16F0040A1A0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+	2B9F9A762C9CB16F0040A1A0 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Preview Assets.xcassets"; path = "Preview Content/Preview Assets.xcassets"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+	2B9F9A6D2C9CB16F0040A1A0 /* Frameworks */ = {
+		isa = PBXFrameworksBuildPhase;
+		buildActionMask = 2147483647;
+		files = (
+		);
+		runOnlyForDeploymentPostprocessing = 0;
+	};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+	2B9F9A702C9CB16F0040A1A0 = {
+		isa = PBXGroup;
+		children = (
+			2B9F9A712C9CB16F0040A1A0 /* InsuranceDashboard */,
+			2B9F9A6F2C9CB16F0040A1A0 /* InsuranceDashboard.app */,
+		);
+		sourceTree = "<group>";
+	};
+	2B9F9A712C9CB16F0040A1A0 /* InsuranceDashboard */ = {
+		isa = PBXGroup;
+		children = (
+			2B9F9A742C9CB16F0040A1A0 /* InsuranceDashboardApp.swift */,
+			2B9F9A752C9CB16F0040A1A0 /* ContentView.swift */,
+			2B9F9A722C9CB16F0040A1A0 /* Assets.xcassets */,
+			2B9F9A732C9CB16F0040A1A0 /* Info.plist */,
+			2B9F9A762C9CB16F0040A1A0 /* Preview Assets.xcassets */,
+		);
+		path = InsuranceDashboard;
+		sourceTree = "<group>";
+	};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+	2B9F9A6B2C9CB16F0040A1A0 /* InsuranceDashboard */ = {
+		isa = PBXNativeTarget;
+		buildConfigurationList = 2B9F9A7B2C9CB16F0040A1A0 /* Build configuration list for PBXNativeTarget "InsuranceDashboard" */;
+		buildPhases = (
+			2B9F9A6C2C9CB16F0040A1A0 /* Sources */,
+			2B9F9A6D2C9CB16F0040A1A0 /* Frameworks */,
+			2B9F9A6E2C9CB16F0040A1A0 /* Resources */,
+		);
+		buildRules = (
+		);
+		dependencies = (
+		);
+		name = InsuranceDashboard;
+		productName = InsuranceDashboard;
+		productReference = 2B9F9A6F2C9CB16F0040A1A0 /* InsuranceDashboard.app */;
+		productType = "com.apple.product-type.application";
+	};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+	2B9F9A6A2C9CB16F0040A1A0 /* Project object */ = {
+		isa = PBXProject;
+		attributes = {
+			BuildIndependentTargetsInParallel = YES;
+			LastSwiftUpdateCheck = 1500;
+			LastUpgradeCheck = 1500;
+			TargetAttributes = {
+				2B9F9A6B2C9CB16F0040A1A0 = {
+					CreatedOnToolsVersion = 15.0;
+				};
+			};
+		};
+		buildConfigurationList = 2B9F9A7A2C9CB16F0040A1A0 /* Build configuration list for PBXProject "InsuranceDashboard" */;
+		compatibilityVersion = "Xcode 14.0";
+		developmentRegion = en;
+		hasScannedForEncodings = 0;
+		knownRegions = (
+			en,
+		);
+		mainGroup = 2B9F9A702C9CB16F0040A1A0;
+		productRefGroup = 2B9F9A702C9CB16F0040A1A0;
+		projectDirPath = "";
+		projectRoot = "";
+		targets = (
+			2B9F9A6B2C9CB16F0040A1A0 /* InsuranceDashboard */,
+		);
+	};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+	2B9F9A6E2C9CB16F0040A1A0 /* Resources */ = {
+		isa = PBXResourcesBuildPhase;
+		buildActionMask = 2147483647;
+		files = (
+			2B9F9A772C9CB16F0040A1A0 /* Assets.xcassets in Resources */,
+		);
+		runOnlyForDeploymentPostprocessing = 0;
+	};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+	2B9F9A6C2C9CB16F0040A1A0 /* Sources */ = {
+		isa = PBXSourcesBuildPhase;
+		buildActionMask = 2147483647;
+		files = (
+			2B9F9A782C9CB16F0040A1A0 /* InsuranceDashboardApp.swift in Sources */,
+			2B9F9A792C9CB16F0040A1A0 /* ContentView.swift in Sources */,
+		);
+		runOnlyForDeploymentPostprocessing = 0;
+	};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+	2B9F9A7C2C9CB16F0040A1A0 /* Debug */ = {
+		isa = XCBuildConfiguration;
+		buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			CLANG_ANALYZER_NONNULL = YES;
+			CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+			CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+			CLANG_ENABLE_MODULES = YES;
+			CLANG_ENABLE_OBJC_ARC = YES;
+			CLANG_ENABLE_OBJC_WEAK = YES;
+			CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+			CLANG_WARN_BOOL_CONVERSION = YES;
+			CLANG_WARN_COMMA = YES;
+			CLANG_WARN_CONSTANT_CONVERSION = YES;
+			CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+			CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+			CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+			CLANG_WARN_EMPTY_BODY = YES;
+			CLANG_WARN_ENUM_CONVERSION = YES;
+			CLANG_WARN_INFINITE_RECURSION = YES;
+			CLANG_WARN_INT_CONVERSION = YES;
+			CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+			CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+			CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+			CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+			CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+			CLANG_WARN_STRICT_PROTOTYPES = YES;
+			CLANG_WARN_SUSPICIOUS_MOVE = YES;
+			CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+			CODE_SIGN_IDENTITY = "iPhone Developer";
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+            DEVELOPMENT_ASSET_PATHS = "";
+			DEVELOPMENT_TEAM = "";
+			ENABLE_BITCODE = NO;
+			ENABLE_PREVIEWS = YES;
+			GCC_C_LANGUAGE_STANDARD = gnu17;
+			INFOPLIST_FILE = InsuranceDashboard/Info.plist;
+			IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+			LD_RUNPATH_SEARCH_PATHS = (
+				"$(inherited)",
+				"@executable_path/Frameworks",
+			);
+			MARKETING_VERSION = 1.0;
+			MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+			PRODUCT_BUNDLE_IDENTIFIER = com.example.insurancedashboard;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			SDKROOT = iphoneos;
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			SWIFT_EMIT_LOC_STRINGS = YES;
+			SWIFT_VERSION = 5.0;
+			TARGETED_DEVICE_FAMILY = "1";
+			VALIDATE_PRODUCT = NO;
+		};
+		name = Debug;
+	};
+	2B9F9A7D2C9CB16F0040A1A0 /* Release */ = {
+		isa = XCBuildConfiguration;
+		buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			CLANG_ANALYZER_NONNULL = YES;
+			CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+			CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+			CLANG_ENABLE_MODULES = YES;
+			CLANG_ENABLE_OBJC_ARC = YES;
+			CLANG_ENABLE_OBJC_WEAK = YES;
+			CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+			CLANG_WARN_BOOL_CONVERSION = YES;
+			CLANG_WARN_COMMA = YES;
+			CLANG_WARN_CONSTANT_CONVERSION = YES;
+			CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+			CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+			CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+			CLANG_WARN_EMPTY_BODY = YES;
+			CLANG_WARN_ENUM_CONVERSION = YES;
+			CLANG_WARN_INFINITE_RECURSION = YES;
+			CLANG_WARN_INT_CONVERSION = YES;
+			CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+			CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+			CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+			CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+			CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+			CLANG_WARN_STRICT_PROTOTYPES = YES;
+			CLANG_WARN_SUSPICIOUS_MOVE = YES;
+			CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+			CODE_SIGN_IDENTITY = "iPhone Developer";
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+            DEVELOPMENT_ASSET_PATHS = "";
+			DEVELOPMENT_TEAM = "";
+			ENABLE_BITCODE = NO;
+			ENABLE_NS_ASSERTIONS = NO;
+			ENABLE_PREVIEWS = YES;
+			GCC_C_LANGUAGE_STANDARD = gnu17;
+			INFOPLIST_FILE = InsuranceDashboard/Info.plist;
+			IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+			LD_RUNPATH_SEARCH_PATHS = (
+				"$(inherited)",
+				"@executable_path/Frameworks",
+			);
+			MARKETING_VERSION = 1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = com.example.insurancedashboard;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			SDKROOT = iphoneos;
+			SWIFT_COMPILATION_MODE = wholemodule;
+			SWIFT_EMIT_LOC_STRINGS = YES;
+			SWIFT_OPTIMIZATION_LEVEL = "-O";
+			SWIFT_VERSION = 5.0;
+			TARGETED_DEVICE_FAMILY = "1";
+			VALIDATE_PRODUCT = YES;
+		};
+		name = Release;
+	};
+	2B9F9A7E2C9CB16F0040A1A0 /* Debug */ = {
+		isa = XCBuildConfiguration;
+		buildSettings = {
+			COPY_PHASE_STRIP = NO;
+			GCC_DYNAMIC_NO_PIC = NO;
+			GCC_OPTIMIZATION_LEVEL = 0;
+			GCC_PREPROCESSOR_DEFINITIONS = (
+				"DEBUG=1",
+				"$(inherited)",
+			);
+			MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+			ONLY_ACTIVE_ARCH = YES;
+		};
+		name = Debug;
+	};
+	2B9F9A7F2C9CB16F0040A1A0 /* Release */ = {
+		isa = XCBuildConfiguration;
+		buildSettings = {
+			COPY_PHASE_STRIP = YES;
+			MTL_ENABLE_DEBUG_INFO = NO;
+			VALIDATE_PRODUCT = YES;
+		};
+		name = Release;
+	};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+	2B9F9A7A2C9CB16F0040A1A0 /* Build configuration list for PBXProject "InsuranceDashboard" */ = {
+		isa = XCConfigurationList;
+		buildConfigurations = (
+			2B9F9A7C2C9CB16F0040A1A0 /* Debug */,
+			2B9F9A7D2C9CB16F0040A1A0 /* Release */,
+		);
+		defaultConfigurationIsVisible = 0;
+		defaultConfigurationName = Debug;
+	};
+	2B9F9A7B2C9CB16F0040A1A0 /* Build configuration list for PBXNativeTarget "InsuranceDashboard" */ = {
+		isa = XCConfigurationList;
+		buildConfigurations = (
+			2B9F9A7E2C9CB16F0040A1A0 /* Debug */,
+			2B9F9A7F2C9CB16F0040A1A0 /* Release */,
+		);
+		defaultConfigurationIsVisible = 0;
+		defaultConfigurationName = Debug;
+	};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 2B9F9A6A2C9CB16F0040A1A0 /* Project object */;
+}

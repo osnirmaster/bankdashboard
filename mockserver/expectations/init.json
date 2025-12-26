@@ -1,0 +1,55 @@
+[
+  {
+    "httpRequest": {
+      "method": "GET",
+      "path": "/account-summary"
+    },
+    "httpResponse": {
+      "statusCode": 200,
+      "headers": [ { "name": "Content-Type", "values": ["application/json"] } ],
+      "body": {
+        "balance": 15000.06,
+        "lastUpdate": "19h16",
+        "availableLimit": 5000.0,
+        "futureCount": 2,
+        "accounts": [
+          { "id": "b2a6d871-2a23-4c6c-bc0e-123456789001", "name": "Itaú", "badge": "itaú", "colorHex": "0B4280" },
+          { "id": "5aab6339-38b5-4d19-9f7c-123456789002", "name": "XP", "badge": "XP", "colorHex": "34C1B5" },
+          { "id": "c13c6d57-29ab-4223-8084-123456789003", "name": "+5", "badge": "+5", "colorHex": "4A4A4A" }
+        ],
+        "shortcuts": [
+          { "id": "bb100001-38b5-4d19-9f7c-123456789002", "title": "Pix e transferir", "systemImage": "arrow.left.arrow.right", "tag": null },
+          { "id": "bb100002-38b5-4d19-9f7c-123456789002", "title": "Cartões", "systemImage": "creditcard", "tag": null },
+          { "id": "bb100003-38b5-4d19-9f7c-123456789002", "title": "Conta Global", "systemImage": "globe", "tag": "Novo" },
+          { "id": "bb100004-38b5-4d19-9f7c-123456789002", "title": "Investimentos", "systemImage": "chart.bar.xaxis", "tag": null }
+        ],
+        "transactions": [
+          {
+            "id": "c13c6d57-29ab-4223-8084-223456789003",
+            "title": "Ontem, 24 de dezembro de 2025",
+            "subtitle": "Saldo do dia: R$ 23.491,06",
+            "amount": 0,
+            "dateLabel": "Ontem",
+            "isFuture": false
+          },
+          {
+            "id": "d13c6d57-29ab-4223-8084-323456789003",
+            "title": "Pix recebido - João",
+            "subtitle": "R$ 350,00",
+            "amount": 350,
+            "dateLabel": "Ontem",
+            "isFuture": false
+          },
+          {
+            "id": "e13c6d57-29ab-4223-8084-423456789003",
+            "title": "Assinatura streaming",
+            "subtitle": "R$ 59,90",
+            "amount": -59.90,
+            "dateLabel": "Hoje",
+            "isFuture": true
+          }
+        ]
+      }
+    }
+  }
+]
